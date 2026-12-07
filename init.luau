@@ -25,7 +25,7 @@ local function updateGridLayout(gridLayout: UIGridLayout)
 end
 
 local function updateAll()
-	for _, gridLayout in pairs(CollectionService:GetTagged(TAG)) do
+	for _, gridLayout in CollectionService:GetTagged(TAG) do
 		updateGridLayout(gridLayout)
 	end
 end
